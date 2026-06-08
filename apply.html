@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Application Form</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Application Form</h1>
+
+<form id="applicationForm">
+
+<input
+type="text"
+id="full_name"
+placeholder="Full Name"
+required>
+
+<input
+type="tel"
+id="phone"
+placeholder="Phone Number"
+required>
+
+<input
+type="number"
+id="age"
+placeholder="Age"
+required>
+
+<select id="ram">
+
+<option>2GB</option>
+<option>3GB</option>
+<option>4GB</option>
+<option>6GB</option>
+<option>8GB+</option>
+
+</select>
+
+<select id="termux">
+
+<option value="true">
+Can Install Termux
+</option>
+
+<option value="false">
+Cannot Install Termux
+</option>
+
+</select>
+
+<select id="internet">
+
+<option>Daily</option>
+<option>Weekly</option>
+<option>Occasionally</option>
+
+</select>
+
+<select id="hours">
+
+<option>2-4</option>
+<option>5-10</option>
+<option>10-20</option>
+<option>20+</option>
+
+</select>
+
+<textarea
+id="motivation"
+placeholder="Why do you want to join?"
+required></textarea>
+
+<textarea
+id="future_goal"
+placeholder="What do you hope to build?"
+required></textarea>
+
+<button type="submit">
+Submit Application
+</button>
+
+</form>
+
+<p id="message"></p>
+
+</div>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/apply.js"></script>
+
+</body>
+</html>

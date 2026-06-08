@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SHOFCO Admin Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>SHOFCO Admin Dashboard</h1>
+
+<div class="stats">
+
+<div class="card">
+<h3>Total Applicants</h3>
+<p id="totalCount">0</p>
+</div>
+
+</div>
+
+<div class="card">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search by name">
+
+<br><br>
+
+<select id="categoryFilter">
+
+<option value="">
+All Categories
+</option>
+
+<option value="Easy To Train">
+Easy To Train
+</option>
+
+<option value="Trainable">
+Trainable
+</option>
+
+<option value="Needs Support">
+Needs Support
+</option>
+
+<option value="Not Suitable Yet">
+Not Suitable Yet
+</option>
+
+</select>
+
+<br><br>
+
+<button id="exportBtn">
+Export CSV
+</button>
+
+</div>
+
+<div class="card">
+
+<div class="table-wrapper">
+
+<table id="applicantsTable">
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Phone</th>
+
+<th>RAM</th>
+
+<th>Score</th>
+
+<th>Category</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>
